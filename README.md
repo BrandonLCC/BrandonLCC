@@ -50,6 +50,7 @@ Desde Chile, desarrollo proyectos que combinan software, datos y automatización
 | --- | --- | --- |
 | [FIFA ML Kedro](https://github.com/BrandonLCC/FIFA_ML_Kedro) | Proyecto colaborativo de análisis y modelado predictivo de jugadores de FIFA 20–23, con flujos de procesamiento de datos y metodología CRISP-DM. | Python, Kedro, Airflow, DVC, Docker |
 | [Portafolio personal](https://github.com/BrandonLCC/brandonlcc_portfolio) | Sitio web para presentar proyectos y habilidades, con una interfaz minimalista y un enfoque en la organización y reutilización de componentes. | React, Vite, Tailwind CSS, DaisyUI |
+| Proximamente | - | - |
 
 ## Actualmente profundizando en
 
