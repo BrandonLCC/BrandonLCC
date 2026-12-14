@@ -59,11 +59,7 @@ Desde Chile, desarrollo proyectos que combinan software, datos y automatización
 - Diseño de aplicaciones, calidad del código y documentación técnica.
 - Deep learning
 - Backend en general
-
-## Conecta conmigo
-
-Puedes conocer más sobre mis proyectos en mi [portafolio web](https://brandonlcc-portfolio.vercel.app/) o explorar mis [repositorios en GitHub](https://github.com/BrandonLCC?tab=repositories).
-
+- Ingenieria de software
 ---
 
 *Comprender el problema, diseñar la solución y construir software que aporte valor.*
